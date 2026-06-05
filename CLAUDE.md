@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-## Project Configuration (fill per project)
+## Project Configuration
 
 ### Project Background
 
@@ -57,6 +57,8 @@ Using [TODO: git / svn].
 - Backend changes: [TODO: verification command]
 - API changes: [TODO: update contract tests]
 - UI changes: [TODO: screenshot diff workflow]
+
+
 
 ## Coding Conventions (universal)
 
